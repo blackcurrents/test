@@ -31,6 +31,7 @@ public class RabbitMQConfig {
         return new Jackson2JsonMessageConverter(objectMapper);
     }
 
+    //wadsdasd
     /**
      * 配置 RabbitTemplate，设置默认的消息转换器
      */
